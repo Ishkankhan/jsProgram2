@@ -4,7 +4,7 @@ const findMax = (arr) => {
     
 };
 let numbers1 = [12, 45, 7, 89, 23];
-console.log("Maximum number in the given array is:", findMax(numbers1));
+console.log("Max number in the given array is:", findMax(numbers1));
 
 
 
